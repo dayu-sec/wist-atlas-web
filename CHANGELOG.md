@@ -3,6 +3,14 @@
 本文件记录 `wist-atlas-web` 的所有重要变更。格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.1.5-alpha] - 2026-12-03
+
+### 修复
+
+- 依赖升到 `@dayu-sec/wist-atlas-graph@0.8.3`：主机状态改为按每台机自己的观测证据判定，
+  没装 agentd 的云资产不再显示「在线」，而是「无 Agent」；上报断了显示「静默 / 无心跳」。
+  卡片上的「盘点于」也改用这台机自己的最近观测时间。
+
 ## [0.1.4-alpha] - 2026-11-13
 
 ### 变更
